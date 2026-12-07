@@ -1,5 +1,11 @@
 # jccrosby-skills
 
+## 3.1.3
+
+### Patch Changes
+
+- [#23](https://github.com/jccrosby/skills/pull/23) [`efa2dae`](https://github.com/jccrosby/skills/commit/efa2daeb27958427477ed76e7b290b3b138f9069) Thanks [@jccrosby](https://github.com/jccrosby)! - Add support for reviewing GitHub pull request stacks in `crosby-pr-review`.
+
 ## 3.1.2
 
 ### Patch Changes
