@@ -1,22 +1,31 @@
 ---
 name: crosby-pr-review
-description: 'Generate a structured PR review outline comparing two branches. Use when reviewing a pull request for KISS compliance, context alignment, evidence of safety, and standard code quality metrics. Does not write PR comments — produces a structured report for the human reviewer.'
+description: 'Review a branch, a GitHub pull request, or a stack of dependent pull requests. Return a read-only report on correctness, simplicity, project fit, and test evidence.'
 ---
 
 # SKILL: crosby-pr-review
 
 ## When to Use
 
-- Reviewing a pull request before merging
+- Reviewing a branch, a pull request, or a whole stack before merging
 - Generating structured, tiered feedback across risk levels
 - Checking compliance with `project-context.md` rules if the file exists
 
 ## Procedure
 
-1. Identify the source and target from the request or PR metadata. For a local branch, use the current branch as source and inspect the configured default branch or upstream for the target. Ask only if the target remains ambiguous and would change the review.
+If the request names a stack or supplies a stack URL, use [Stacked pull requests](#stacked-pull-requests) to set the scope. Apply the same review criteria and report format below.
+
+1. Identify the source and target from the request or PR metadata. For a local branch, use the current branch as source. Inspect the configured default branch or upstream for the target. Ask only if the target remains ambiguous and would change the review.
 2. Review the merge-base diff and changed files. Include relevant uncommitted changes only when the user asks for them.
 3. Apply the review criteria below.
-4. Output the report in the format below. Do **not** write PR comments directly.
+4. Return the report in the format below. Keep the review read-only.
+
+## Stacked pull requests
+
+1. Review the whole stack when the user asks for it or supplies a stack URL. For one PR in a stack, use the other layers as context and report findings for the requested PR.
+2. For a native stack, use the GitHub stack page or read `PullRequest.stack` from a member PR. For a manually linked chain, match each child's base repository and branch to its parent's head. If membership, order, or a layer's diff is unclear, report the gap and review the layers you can verify. [GitHub GraphQL reference](https://docs.github.com/en/graphql/reference/pulls#pullrequeststack)
+3. For a whole stack, review open PRs bottom-up. Record each PR's base and head commit IDs before reading its GitHub diff. For a local comparison, use the merge base of that PR's declared base and head. Recheck both commit IDs and the stack order before reporting. If they changed, refresh the affected review or mark it incomplete. [GitHub review guide](https://docs.github.com/en/pull-requests/how-tos/review-pull-requests/reviewing-stacked-pull-requests)
+4. Check whether each layer can land safely before later layers. Look for callers, tests, or migration steps that only appear in a later PR. Report each issue once under the PR that introduces it. For a whole stack, list the PRs in order and flag blockers or gaps in the summary. Include the owning PR link with each finding.
 
 ## Review Criteria
 
