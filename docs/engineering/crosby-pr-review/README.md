@@ -2,13 +2,14 @@
 
 ## Purpose
 
-This skill generates a structured review of a pull request, with attention to scope, simplicity, context alignment, and risk.
+This skill reviews a branch, a single pull request, or a stack of dependent pull requests. It checks scope, simplicity, fit with the project, and risk.
 
 ## When to use it
 
 Use it when:
 
 - you need to review a branch before merge,
+- you need to review a GitHub stack from a stack link or one of its PRs,
 - you want a structured framework for feedback,
 - or you want to flag risk without posting direct PR comments.
 
@@ -19,6 +20,8 @@ Use it when:
 3. Review scope, simplicity, project alignment, and evidence of safety.
 4. Sort findings by severity and priority.
 5. Return the review in a readable report format.
+
+For a whole stack, the skill reviews each PR against its own base, in merge order. The report links each finding to the PR that introduced it and flags blockers across PRs.
 
 ## Review criteria
 
