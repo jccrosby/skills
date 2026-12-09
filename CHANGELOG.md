@@ -1,5 +1,11 @@
 # jccrosby-skills
 
+## 3.1.4
+
+### Patch Changes
+
+- [#26](https://github.com/jccrosby/skills/pull/26) [`ee6da02`](https://github.com/jccrosby/skills/commit/ee6da020780749fb1e6849b2a11e7070dec8703d) Thanks [@jccrosby](https://github.com/jccrosby)! - Updates peer review skill
+
 ## 3.1.3
 
 ### Patch Changes
