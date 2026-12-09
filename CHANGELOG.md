@@ -1,5 +1,11 @@
 # jccrosby-skills
 
+## 3.1.5
+
+### Patch Changes
+
+- [#28](https://github.com/jccrosby/skills/pull/28) [`5d9539b`](https://github.com/jccrosby/skills/commit/5d9539ba011a80ef24bd700d357129934d6e0691) Thanks [@jccrosby](https://github.com/jccrosby)! - Adjust the peer feedback skill
+
 ## 3.1.4
 
 ### Patch Changes
