@@ -10,9 +10,9 @@ Use it when you have notes for a year-end peer review or want to polish an answe
 
 ## Bring your examples
 
-Keep one Markdown file per peer. For each example, note what the person did and what changed for you or the team. If you suggest a change, include a behavior the person could try next year.
+Start with meeting notes, examples you remember, or a Markdown file per peer. Prior reviews are optional and can help with style.
 
-The skill starts with one question and builds on your reply. Say “draft now” when you're ready to see the answers.
+The skill asks one question at a time to fill gaps in both Culture Amp answers. Before drafting, it recaps the points it plans to cover and checks for anything else you want to include. Say “draft now” at any point to use what you've covered so far.
 
 ```text
 Use $crosby-peer-feedback to walk me through Alex's review from ./reviews/alex.md.
@@ -21,8 +21,9 @@ Use $crosby-peer-feedback to walk me through Alex's review from ./reviews/alex.m
 ## It's working if
 
 - You can copy each answer into its own field.
-- You recognize the examples and their impact from your notes.
-- The person has a clear next step when your notes support one.
+- The strongest example shows a decision the peer made and what it changed for you or the team.
+- Each named competency connects to an example or a next step.
+- Distinct contributions and growth areas stay visible in the draft.
 
 ## Where it fits
 
