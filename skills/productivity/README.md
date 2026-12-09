@@ -45,6 +45,7 @@ The productivity folder now includes the following skills:
 - `crosby-prompt-create` — Reviews and refines rough requests into focused, reusable model prompts, including clarification, persona, and scope guidance.
 - `crosby-language-simplify` — Simplify a user-provided prompt while preserving its intent, requirements, and technical details.
 - `crosby-unslop` — Removes recognizable AI writing patterns while preserving the meaning and intended tone of existing text.
+- [crosby-peer-feedback](crosby-peer-feedback/SKILL.md) drafts or polishes two copy-ready Culture Amp answers from year-end peer review notes. Use it to turn one Markdown file per peer into a review.
 
 For idea evaluation, use: "Use crosby-proven-better-new to evaluate this tool idea against my current workaround."
 See the [usage guide](../../docs/productivity/crosby-proven-better-new/README.md) for examples and expected output.
