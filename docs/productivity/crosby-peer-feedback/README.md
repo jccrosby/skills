@@ -2,7 +2,7 @@
 
 ## What it does
 
-The skill turns your notes into two copy-ready Culture Amp answers. It uses your examples to describe impact and suggest a practical next step.
+The skill uses MLB's competencies to guide a conversation about each peer's work. It turns your examples into two copy-ready Culture Amp answers.
 
 ## When to use it
 
@@ -12,8 +12,10 @@ Use it when you have notes for a year-end peer review or want to polish an answe
 
 Keep one Markdown file per peer. For each example, note what the person did and what changed for you or the team. If you suggest a change, include a behavior the person could try next year.
 
+The skill starts with one question and builds on your reply. Say “draft now” when you're ready to see the answers.
+
 ```text
-Use $crosby-peer-feedback to draft both Culture Amp answers from ./reviews/alex.md.
+Use $crosby-peer-feedback to walk me through Alex's review from ./reviews/alex.md.
 ```
 
 ## It's working if
