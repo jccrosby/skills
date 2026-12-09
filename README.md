@@ -2,6 +2,45 @@
 
 This repository is a curated library of reusable AI-assisted workflows, operating patterns, and documentation playbooks. It is designed for work that benefits from clear prompts, disciplined task structure, and repeatable execution patterns rather than application code.
 
+## Install, update, and remove skills
+
+Run these commands from the project where you use the skills. You need Node.js and npm to run the [Skills CLI](https://github.com/vercel-labs/skills/blob/main/docs/commands.md).
+
+For skills you use across projects, add `--global` when installing or removing.
+When updating those skills, replace `--project` with `--global`.
+
+### Install
+
+Choose skills from this repository and select your agent when prompted.
+
+```bash
+npx skills@latest add jccrosby/skills
+```
+
+To install one skill by name, pass `--skill`.
+
+```bash
+npx skills@latest add jccrosby/skills --skill=crosby-pr-review
+```
+
+### Update
+
+Update all installed skills from this repository, or update one by name.
+
+```bash
+npx skills@latest update --project --source jccrosby/skills
+npx skills@latest update crosby-pr-review --project
+```
+
+### Remove
+
+Remove one skill by name, or remove all tracked skills from this repository.
+
+```bash
+npx skills@latest remove crosby-pr-review
+npx skills@latest remove jccrosby/skills
+```
+
 ## Overview
 
 The project holds a collection of skills grouped by purpose. Each skill is intentionally narrow and task-oriented so it can be reused across different repos and teams without becoming a monolithic automation layer.
