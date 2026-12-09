@@ -12,7 +12,9 @@ Use it when you have notes for a year-end peer review or want to polish an answe
 
 Start with meeting notes, examples you remember, or a Markdown file per peer. Prior reviews are optional and can help with style.
 
-The skill asks one question at a time to fill gaps in both Culture Amp answers. Before drafting, it recaps the points it plans to cover and checks for anything else you want to include. Say “draft now” at any point to use what you've covered so far.
+The skill uses MLB’s six core competencies to decide what to ask. If you mention a handoff, it might ask which decision your teammate helped you make. Your answer helps distinguish someone who weighed competing options from someone who cleared a barrier between teams.
+
+Before drafting, it shows which examples support each competency. Correct the interpretation, add another example, or say “draft now” to use what you have.
 
 ```text
 Use $crosby-peer-feedback to walk me through Alex's review from ./reviews/alex.md.
