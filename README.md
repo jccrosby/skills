@@ -61,6 +61,10 @@ Use [crosby-proven-better-new](skills/productivity/crosby-proven-better-new/SKIL
 It researches alternatives, separates evidence from assumptions, and suggests small tests for important unknowns.
 The [usage guide](docs/productivity/crosby-proven-better-new/README.md) includes examples for personal tools, internal projects, and commercial apps.
 
+### Peer feedback
+
+Use [crosby-peer-feedback](skills/productivity/crosby-peer-feedback/SKILL.md) to draft year-end Culture Amp answers from your notes. The [usage guide](docs/productivity/crosby-peer-feedback/README.md) shows how to invoke it.
+
 ## Repository conventions
 
 This repo follows a few core principles:
