@@ -1,5 +1,11 @@
 # jccrosby-skills
 
+## 3.1.6
+
+### Patch Changes
+
+- [#30](https://github.com/jccrosby/skills/pull/30) [`12010bb`](https://github.com/jccrosby/skills/commit/12010bb1466552661b873660d582d5931a761d62) Thanks [@jccrosby](https://github.com/jccrosby)! - Expands the peer feedback interview process and references
+
 ## 3.1.5
 
 ### Patch Changes
